@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Abhishek Mishra | Full Stack MERN Developer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="net" aria-hidden="true"></canvas>
+    <header>
+      <nav>
+        <a href="#home" class="logo"><b>&gt;</b> abhishek...</a>
+        <ul id="links">
+          <li><a href="#home" class="active">home</a></li>
+          <li><a href="#about">about</a></li>
+          <li><a href="#skills">skills</a></li>
+          <li><a href="#projects">projects</a></li>
+          <li><a href="#contact">contact</a></li>
+          <li><button id="theme" aria-label="Toggle theme">◐</button></li>
+        </ul>
+        <button id="menu" aria-label="Menu">☰</button>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <div>
+        <span class="status"><i></i>open to internships &amp; jobs</span>
+        <h1>Hi, I’m <span class="grad">Abhishek Mishra</span></h1>
+        <div class="role" id="typed"></div>
+        <p class="lead">
+          I build real-world web applications with React, Node.js, Express and
+          MongoDB, learning by building, debugging and shipping.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#projects">View projects →</a>
+          <a class="btn ghost" href="Profile.pdf" download>Download resume ⬇</a>
+          <a
+            class="btn ghost"
+            href="https://www.linkedin.com/in/abhishekmishra-717948305"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn ↗</a
+          >
+        </div>
+      </div>
+      <div class="glass term">
+        <div class="bar">
+          <i></i><i></i><i></i><span style="margin-left: 8px">profile.js</span>
+        </div>
+        <pre><span class="k">const</span> developer = {
+  name: <span class="s">"Abhishek Mishra"</span>,
+  role: <span class="s">"Full Stack MERN Developer"</span>,
+  location: <span class="s">"Mumbai, India"</span>,
+  studying: <span class="s">"M.Sc. IT (2025–2027)"</span>,
+  stack: [<span class="s">"React"</span>, <span class="s">"Node"</span>, <span class="s">"Express"</span>, <span class="s">"MongoDB"</span>],
+  learning: [<span class="s">"DSA"</span>, <span class="s">"REST APIs"</span>, <span class="s">"Auth"</span>],
+  openToWork: <span class="n">true</span>
+};
+<span class="c">// learn → code → build → deploy</span></pre>
+      </div>
+    </section>
+
+    <section id="about" class="reveal">
+      <div class="label">// 01 about</div>
+      <h2>Building things <span class="grad">that work</span></h2>
+      <div class="about">
+        <div class="glass">
+          <p>
+            I’m an M.Sc. IT student at Thakur College of Science &amp; Commerce
+            (Mumbai University) and an aspiring Full-Stack MERN developer.
+          </p>
+          <p>
+            I started with HTML, CSS and JavaScript, then moved into React.js,
+            Node.js, Express.js and MongoDB. Right now I’m focused on REST APIs,
+            backend development, authentication, database management, Git/GitHub
+            and DSA.
+          </p>
+          <p>
+            My goal is to become a strong software engineer by continuously
+            building projects and sharpening my problem-solving.
+          </p>
+        </div>
+        <div class="stats">
+          <div class="glass stat">
+            <b class="grad">B.Sc. IT</b
+            ><span>Mumbai University · 2022–2025</span>
+          </div>
+          <div class="glass stat">
+            <b class="grad">M.Sc. IT</b
+            ><span>Mumbai University · 2025–2027</span>
+          </div>
+          <div class="glass stat">
+            <b class="grad">MERN</b
+            ><span>MongoDB · Express · React · Node</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <div class="label">// 02 skills</div>
+      <h2>Tech <span class="grad">stack</span></h2>
+      <div class="skills" id="skillGrid"></div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <div class="label">// 03 projects</div>
+      <h2>Selected <span class="grad">work</span></h2>
+      <div class="projects">
+        <article class="glass proj">
+          <div class="id">project_01 · deployed</div>
+          <h3>VSMS – Vehicle Service Management System</h3>
+          <p>
+            Users book vehicle services and track their service history, while
+            admins manage incoming service requests. Includes authentication and
+            is deployed live.
+          </p>
+          <div class="tags">
+            <span>MongoDB</span><span>Express</span><span>React</span
+            ><span>Node.js</span><span>Auth</span>
+          </div>
+          <div class="row">
+            <a class="btn ghost" href="#">Repository</a
+            ><a class="btn" href="#">Live demo ↗</a>
+          </div>
+        </article>
+        <article class="glass proj">
+          <div class="id">project_02</div>
+          <h3>DIGI-MARKET</h3>
+          <p>
+            A full-stack web application built end to end with the MERN stack: a
+            React front end talking to a Node/Express API backed by MongoDB.
+          </p>
+          <div class="tags">
+            <span>MongoDB</span><span>Express</span><span>React</span
+            ><span>Node.js</span>
+          </div>
+          <div class="row">
+            <a class="btn ghost" href="#">Repository</a
+            ><a class="btn" href="#">Live demo ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <div class="label">// 04 contact</div>
+      <h2>Let’s <span class="grad">connect</span></h2>
+      <div class="contact">
+        <form id="form" class="glass">
+          <label>name<input name="name" required /></label>
+          <label>email<input name="email" type="email" required /></label>
+          <label>message<textarea name="message" required></textarea></label>
+          <div id="status" role="status"></div>
+          <button class="btn" type="submit">send_message()</button>
+        </form>
+        <div class="glass chat">
+          <h3>✦ Ask my assistant</h3>
+          <div id="log">
+            <div class="msg bot">Hi! Ask me anything about Abhishek.</div>
+          </div>
+          <div class="qs" id="qs"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© <span id="yr"></span> Abhishek Mishra</span>
+      <ul>
+        <li><a href="#home">home</a></li>
+        <li><a href="#about">about</a></li>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="mailto:cmabhishek50@gmail.com">email</a></li>
+      </ul>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
